@@ -280,13 +280,6 @@
         "url": "https://twisted.hackclub.com"
     },
     {
-        "slug": "uplink",
-        "name": "Uplink",
-        "channel": "#uplink",
-        "link": "https://hackclub.slack.com/channels/uplink",
-        "url": "https://uplink.hackclub.com?source=programs"
-    },
-    {
         "slug": "vibes",
         "name": "Vibes",
         "channel": "#vibes",
