@@ -91,13 +91,6 @@
         "url": "https://fabricate.hackclub.com/?utm_source=programs_page"
     },
     {
-        "slug": "fallen",
-        "name": "Fallen",
-        "channel": "#fallen",
-        "link": "https://hackclub.slack.com/channels/fallen",
-        "url": "https://fallen.hackclub.com"
-    },
-    {
         "slug": "fellows",
         "name": "Fellows",
         "channel": "#fellows-fund",
@@ -159,13 +152,6 @@
         "channel": "#haggle",
         "link": "https://hackclub.slack.com/channels/haggle",
         "url": "https://haggle.hackclub.com"
-    },
-    {
-        "slug": "half-life",
-        "name": "Half Life",
-        "channel": "#half-life",
-        "link": "https://hackclub.slack.com/channels/half-life",
-        "url": "https://halflife.hackclub.com"
     },
     {
         "slug": "jame-gam",
