@@ -6,7 +6,7 @@
         "link": "https://hackclub.slack.com/channels/bakebuild",
         "helpChannel": null,
         "helpLink": null,
-        "logo": "events/bakebuild.webp",
+        "logo": null,
         "url": "https://bakebuild.hackclub.com/"
     },
     {
@@ -16,7 +16,7 @@
         "link": "https://hackclub.slack.com/channels/bashed",
         "helpChannel": null,
         "helpLink": null,
-        "logo": "events/bashed.webp",
+        "logo": null,
         "url": "https://bashed.hackclub.com"
     },
     {
@@ -26,7 +26,7 @@
         "link": "https://hackclub.slack.com/channels/battletown",
         "helpChannel": null,
         "helpLink": null,
-        "logo": "events/battletown.webp",
+        "logo": null,
         "url": "https://battletown.hackclub.com"
     },
     {
@@ -36,7 +36,7 @@
         "link": "https://hackclub.slack.com/channels/boba",
         "helpChannel": "#help-others-boba",
         "helpLink": "https://hackclub.slack.com/channels/help-others-boba",
-        "logo": "events/boba-drops.png",
+        "logo": null,
         "url": "https://boba.hackclub.com"
     },
     {
@@ -46,7 +46,7 @@
         "link": "https://hackclub.slack.com/channels/leaders",
         "helpChannel": null,
         "helpLink": null,
-        "logo": "events/club-shop.webp",
+        "logo": null,
         "url": "https://clubs.hackclub.com/"
     },
     {
@@ -56,7 +56,7 @@
         "link": "https://hackclub.slack.com/channels/coral",
         "helpChannel": "#coral-help",
         "helpLink": "https://hackclub.slack.com/channels/coral-help",
-        "logo": "events/coral.webp",
+        "logo": null,
         "url": "https://coral.hackclub.com?ref=programs"
     },
     {
@@ -66,7 +66,7 @@
         "link": "https://hackclub.slack.com/channels/cq",
         "helpChannel": "#cq-help",
         "helpLink": "https://hackclub.slack.com/channels/cq-help",
-        "logo": "events/cq.png",
+        "logo": null,
         "url": "https://cq.hackclub.com"
     },
     {
@@ -76,7 +76,7 @@
         "link": "https://hackclub.slack.com/channels/crossroads",
         "helpChannel": "#crossroads-help",
         "helpLink": "https://hackclub.slack.com/channels/crossroads-help",
-        "logo": "events/crossroads.webp",
+        "logo": null,
         "url": "https://crossroads.hackclub.com"
     },
     {
@@ -86,7 +86,7 @@
         "link": "https://hackclub.slack.com/channels/cupid",
         "helpChannel": null,
         "helpLink": null,
-        "logo": "events/cupid.webp",
+        "logo": null,
         "url": "https://cupid.hackclub.com?ref=programs-page"
     },
     {
@@ -96,7 +96,7 @@
         "link": "https://hackclub.slack.com/channels/disposition",
         "helpChannel": null,
         "helpLink": null,
-        "logo": "events/disposition.webp",
+        "logo": null,
         "url": null
     },
     {
@@ -106,7 +106,7 @@
         "link": "https://hackclub.slack.com/channels/embassy",
         "helpChannel": "#embassy-help",
         "helpLink": "https://hackclub.slack.com/channels/embassy-help",
-        "logo": "events/embassy.webp",
+        "logo": null,
         "url": "https://embassy.hackclub.com"
     },
     {
@@ -116,8 +116,18 @@
         "link": "https://hackclub.slack.com/channels/expedition-ireland",
         "helpChannel": "#expedition-help",
         "helpLink": "https://hackclub.slack.com/channels/expedition-help",
-        "logo": "events/expedition.webp",
+        "logo": null,
         "url": "https://expedition.hackclub.com"
+    },
+    {
+        "slug": "explorables-challenge",
+        "name": "Explorables Challenge",
+        "channel": "#explorables",
+        "link": "https://hackclub.slack.com/channels/explorables",
+        "helpChannel": null,
+        "helpLink": null,
+        "logo": null,
+        "url": "https://explorables.hackclub.com/?ref=programs"
     },
     {
         "slug": "fabricate",
@@ -126,7 +136,7 @@
         "link": "https://hackclub.slack.com/channels/fabricate",
         "helpChannel": "#fabricate-help",
         "helpLink": "https://hackclub.slack.com/channels/fabricate-help",
-        "logo": "events/fabricate.webp",
+        "logo": null,
         "url": "https://fabricate.hackclub.com/?utm_source=programs_page"
     },
     {
@@ -136,7 +146,7 @@
         "link": "https://hackclub.slack.com/channels/fellows-fund",
         "helpChannel": "#fellows-help",
         "helpLink": "https://hackclub.slack.com/channels/fellows-help",
-        "logo": "events/fellows.webp",
+        "logo": null,
         "url": "https://fellows.hackclub.com"
     },
     {
@@ -146,7 +156,7 @@
         "link": "https://hackclub.slack.com/channels/fjording",
         "helpChannel": "#fjording-help",
         "helpLink": "https://hackclub.slack.com/channels/fjording-help",
-        "logo": "events/fjording-it.png",
+        "logo": null,
         "url": "https://fjording.hackclub.com"
     },
     {
@@ -156,7 +166,7 @@
         "link": "https://hackclub.slack.com/channels/flavorless",
         "helpChannel": null,
         "helpLink": null,
-        "logo": "events/flavorless.png",
+        "logo": null,
         "url": "https://flavorless.hackclub.com"
     },
     {
@@ -166,7 +176,7 @@
         "link": "https://hackclub.slack.com/channels/folktale",
         "helpChannel": "#folktale-help",
         "helpLink": "https://hackclub.slack.com/channels/folktale-help",
-        "logo": "events/folktale.webp",
+        "logo": null,
         "url": "https://folktale.hackclub.com"
     },
     {
@@ -176,7 +186,7 @@
         "link": "https://hackclub.slack.com/channels/forge",
         "helpChannel": "#forge-help",
         "helpLink": "https://hackclub.slack.com/channels/forge-help",
-        "logo": "events/forge.png",
+        "logo": null,
         "url": "https://forge.hackclub.com"
     },
     {
@@ -186,7 +196,7 @@
         "link": "https://hackclub.slack.com/channels/fusering",
         "helpChannel": null,
         "helpLink": null,
-        "logo": "events/fusering.png",
+        "logo": null,
         "url": "https://fusering.hackclub.com"
     },
     {
@@ -196,7 +206,7 @@
         "link": "https://hackclub.slack.com/channels/mc-modding",
         "helpChannel": null,
         "helpLink": null,
-        "logo": "events/hackcraft-mod-edition.webp",
+        "logo": null,
         "url": "https://hackcraft.hackclub.com"
     },
     {
@@ -206,7 +216,7 @@
         "link": "https://hackclub.slack.com/channels/hacklet",
         "helpChannel": null,
         "helpLink": null,
-        "logo": "events/hacklet.png",
+        "logo": null,
         "url": "https://hacklet.hackclub.com"
     },
     {
@@ -216,7 +226,7 @@
         "link": "https://hackclub.slack.com/channels/haggle",
         "helpChannel": "#haggle-help",
         "helpLink": "https://hackclub.slack.com/channels/haggle-help",
-        "logo": "events/haggle.webp",
+        "logo": null,
         "url": "https://haggle.hackclub.com"
     },
     {
@@ -226,7 +236,7 @@
         "link": "https://hackclub.slack.com/channels/jame-gam",
         "helpChannel": "#jame-gam-help",
         "helpLink": "https://hackclub.slack.com/channels/jame-gam-help",
-        "logo": "events/jame-gam.png",
+        "logo": null,
         "url": "https://jamegam.hackclub.com"
     },
     {
@@ -236,7 +246,7 @@
         "link": "https://hackclub.slack.com/channels/mipmap",
         "helpChannel": null,
         "helpLink": null,
-        "logo": "events/mipmap.webp",
+        "logo": null,
         "url": "https://mipmap.hackclub.com"
     },
     {
@@ -246,7 +256,7 @@
         "link": "https://hackclub.slack.com/channels/molten",
         "helpChannel": "#molten-help",
         "helpLink": "https://hackclub.slack.com/channels/molten-help",
-        "logo": "events/molten.webp",
+        "logo": null,
         "url": "https://molten.hackclub.com"
     },
     {
@@ -256,7 +266,7 @@
         "link": "https://hackclub.slack.com/channels/phantom",
         "helpChannel": "#phantom-help",
         "helpLink": "https://hackclub.slack.com/channels/phantom-help",
-        "logo": "events/phantom.webp",
+        "logo": null,
         "url": "https://phantom.hackclub.com"
     },
     {
@@ -266,7 +276,7 @@
         "link": "https://hackclub.slack.com/channels/re-dream",
         "helpChannel": "#re-dream-help",
         "helpLink": "https://hackclub.slack.com/channels/re-dream-help",
-        "logo": "events/re-dream.webp",
+        "logo": null,
         "url": "https://re-dream.hackclub.com"
     },
     {
@@ -276,7 +286,7 @@
         "link": "https://hackclub.slack.com/channels/relive",
         "helpChannel": null,
         "helpLink": null,
-        "logo": "events/relive.jpg",
+        "logo": null,
         "url": "https://relive.hackclub.com"
     },
     {
@@ -286,7 +296,7 @@
         "link": "https://hackclub.slack.com/channels/shredder",
         "helpChannel": "#shredder-help",
         "helpLink": "https://hackclub.slack.com/channels/shredder-help",
-        "logo": "events/shredder.webp",
+        "logo": null,
         "url": "https://shredder.hackclub.com/"
     },
     {
@@ -296,7 +306,7 @@
         "link": "https://hackclub.slack.com/channels/sprig",
         "helpChannel": null,
         "helpLink": null,
-        "logo": "events/sprig.webp",
+        "logo": null,
         "url": "https://sprig.hackclub.com"
     },
     {
@@ -306,7 +316,7 @@
         "link": "https://hackclub.slack.com/channels/storyboard",
         "helpChannel": "#storyboard-help",
         "helpLink": "https://hackclub.slack.com/channels/storyboard-help",
-        "logo": "events/storyboard-v3.png",
+        "logo": null,
         "url": "https://storyboard.hackclub.com"
     },
     {
@@ -316,7 +326,7 @@
         "link": "https://hackclub.slack.com/channels/survive",
         "helpChannel": "#survive-help",
         "helpLink": "https://hackclub.slack.com/channels/survive-help",
-        "logo": "events/survive.png",
+        "logo": null,
         "url": "https://survive.hackclub.com"
     },
     {
@@ -326,7 +336,7 @@
         "link": "https://hackclub.slack.com/channels/swirl",
         "helpChannel": null,
         "helpLink": null,
-        "logo": "events/swirl.png",
+        "logo": null,
         "url": "https://swirl.hackclub.com"
     },
     {
@@ -336,7 +346,7 @@
         "link": "https://hackclub.slack.com/channels/taiyaki",
         "helpChannel": "#taiyaki-help",
         "helpLink": "https://hackclub.slack.com/channels/taiyaki-help",
-        "logo": "events/taiyaki.webp",
+        "logo": null,
         "url": "https://taiyaki.hackclub.com"
     },
     {
@@ -346,7 +356,7 @@
         "link": "https://hackclub.slack.com/channels/terra",
         "helpChannel": "#terra-help",
         "helpLink": "https://hackclub.slack.com/channels/terra-help",
-        "logo": "events/terra.webp",
+        "logo": null,
         "url": "https://terra.hackclub.com"
     },
     {
@@ -356,7 +366,7 @@
         "link": "https://hackclub.slack.com/channels/tickets-ysws",
         "helpChannel": null,
         "helpLink": null,
-        "logo": "events/tickets.webp",
+        "logo": null,
         "url": "https://tickets.hackclub.com/"
     },
     {
@@ -366,7 +376,7 @@
         "link": "https://hackclub.slack.com/channels/torque",
         "helpChannel": null,
         "helpLink": null,
-        "logo": "events/torque.png",
+        "logo": null,
         "url": "https://torque.hackclub.com"
     },
     {
@@ -376,8 +386,18 @@
         "link": "https://hackclub.slack.com/channels/twisted",
         "helpChannel": "#twisted-help",
         "helpLink": "https://hackclub.slack.com/channels/twisted-help",
-        "logo": "events/twisted.webp",
+        "logo": null,
         "url": "https://twisted.hackclub.com"
+    },
+    {
+        "slug": "uplink",
+        "name": "Uplink",
+        "channel": "#uplink",
+        "link": "https://hackclub.slack.com/channels/uplink",
+        "helpChannel": null,
+        "helpLink": null,
+        "logo": null,
+        "url": "https://uplink.hackclub.com?source=programs"
     },
     {
         "slug": "vibes",
@@ -386,7 +406,7 @@
         "link": "https://hackclub.slack.com/channels/vibes",
         "helpChannel": null,
         "helpLink": null,
-        "logo": "events/vibes.webp",
+        "logo": null,
         "url": "https://vibes.hackclub.com"
     },
     {
@@ -396,7 +416,7 @@
         "link": "https://hackclub.slack.com/channels/voyage",
         "helpChannel": null,
         "helpLink": null,
-        "logo": "events/voyage.webp",
+        "logo": null,
         "url": "https://voyage.hackclub.com"
     }
 ]
