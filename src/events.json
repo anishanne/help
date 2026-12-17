@@ -1,5 +1,15 @@
 [
     {
+        "slug": "advent",
+        "name": "advent",
+        "channel": "#advent",
+        "link": "https://hackclub.slack.com/channels/advent",
+        "helpChannel": null,
+        "helpLink": null,
+        "logo": null,
+        "url": "https://advent.hackclub.com"
+    },
+    {
         "slug": "bakebuild",
         "name": "BakeBuild",
         "channel": "#bakebuild",
@@ -97,7 +107,7 @@
         "helpChannel": null,
         "helpLink": null,
         "logo": null,
-        "url": null
+        "url": "https://disposition.hackclub.com/"
     },
     {
         "slug": "embassy",
@@ -360,16 +370,6 @@
         "url": "https://terra.hackclub.com"
     },
     {
-        "slug": "tickets",
-        "name": "Tickets",
-        "channel": "#tickets-ysws",
-        "link": "https://hackclub.slack.com/channels/tickets-ysws",
-        "helpChannel": null,
-        "helpLink": null,
-        "logo": null,
-        "url": "https://tickets.hackclub.com/"
-    },
-    {
         "slug": "torque",
         "name": "Torque",
         "channel": "#torque",
@@ -378,6 +378,16 @@
         "helpLink": null,
         "logo": null,
         "url": "https://torque.hackclub.com"
+    },
+    {
+        "slug": "tty",
+        "name": "TTY",
+        "channel": "#tty",
+        "link": "https://hackclub.slack.com/channels/tty",
+        "helpChannel": null,
+        "helpLink": null,
+        "logo": null,
+        "url": "https://tty.hackclub.com/?utm_source=hackclub.com/programs"
     },
     {
         "slug": "twisted",
