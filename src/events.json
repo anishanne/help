@@ -230,26 +230,6 @@
         "url": "https://hacklet.hackclub.com"
     },
     {
-        "slug": "haggle",
-        "name": "Haggle ",
-        "channel": "#haggle",
-        "link": "https://hackclub.slack.com/channels/haggle",
-        "helpChannel": "#haggle-help",
-        "helpLink": "https://hackclub.slack.com/channels/haggle-help",
-        "logo": null,
-        "url": "https://haggle.hackclub.com"
-    },
-    {
-        "slug": "jame-gam",
-        "name": "jame gam",
-        "channel": "#jame-gam",
-        "link": "https://hackclub.slack.com/channels/jame-gam",
-        "helpChannel": "#jame-gam-help",
-        "helpLink": "https://hackclub.slack.com/channels/jame-gam-help",
-        "logo": null,
-        "url": "https://jamegam.hackclub.com"
-    },
-    {
         "slug": "mipmap",
         "name": "Mipmap",
         "channel": "#mipmap",
